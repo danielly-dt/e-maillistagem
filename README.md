@@ -64,4 +64,5 @@ criou um e-mail de promoções personalizado;
 testou e otimizou e-mails para compatibilidade;
 compreendeu a importância da acessibilidade em e-mails.
 
+https://kinsta.com/pt/blog/email-html/
 
